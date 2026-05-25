@@ -1,0 +1,1 @@
+# SMS-MAN-Delivery-Latency-Report-2026-what-affects-OTP-arrival-times-
